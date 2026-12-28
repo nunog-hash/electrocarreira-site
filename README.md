@@ -4,24 +4,20 @@ Site de uma página, sem dependências nem compilação. Para o ver, abra `index
 
 | Pasta ou ficheiro | Conteúdo |
 | --- | --- |
-| `index.html` | Página completa: textos, estilos e animações |
-| `simbolo/` | 44 fotogramas do símbolo em 3D da abertura |
-| `cabos/` | 56 fotogramas dos cabos em 3D da secção de serviços |
-| `marca/` | Carrinha, jante e logótipos em SVG |
+| `index.html` | Página completa: textos, estilos, animações e cabos em 3D ao vivo (WebGL2, sem bibliotecas) |
+| `marca/` | Carrinha, jante, logótipos em SVG e `rio.jpg`, a imagem usada quando o dispositivo não suporta 3D |
 | `img/trabalhos/` | Fotografias das obras |
 | `fonts/` | Lugar para a Gilroy, a fonte da marca (ver `fonts/LEIA-ME.md`) |
 
 ## Publicar
 
 1. Guarde uma cópia do site atual.
-2. Copie `index.html`, `simbolo/`, `cabos/`, `marca/` e `fonts/` para a raiz do servidor.
+2. Copie `index.html`, `marca/` e `fonts/` para a raiz do servidor.
 3. Não substitua a pasta `img/` do servidor electrocarreira.pt: as fotografias que lá estão têm melhor resolução do que as deste repositório.
 
 ## Cores
 
-- Azul: `#1CA0DD`
-- Cinza: `#8A8D8E`
-- Cinza escuro, só para fundos com texto pequeno: `#6E7173`
-- Cinza claro: `#E4E6E7`
-
-O site não usa preto.
+- Azul da marca: `#1CA0DD`
+- Cinza da marca: `#8A8D8E`
+- Azul para texto e botões: `#0A6399`
+- Cinza claro para fundos: `#EDF1F3`
